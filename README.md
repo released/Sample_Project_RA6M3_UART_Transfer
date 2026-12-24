@@ -69,3 +69,5 @@ Transfer 使用自己的 programmer HEX／ELF。測試不需要 App BIN，且未
 - Transfer 使用自己的 programmer 映像，不需要 App BIN。Boot 保持靜默，沒有 terminal reset 指令。
 - [更新耗時、報告摘要與結果限制](https://released.github.io/slide_boot_loader_for_RA6/experiments.html#ra6m3-uart-update-measurements)。
 - 來源碼：[Transfer](https://github.com/released/Sample_Project_RA6M3_UART_Transfer)／[Boot](https://github.com/released/Sample_Project_RA6M3_ISP_Boot_loader_UART)／[App](https://github.com/released/Sample_Project_RA6M3_ISP_Boot_loader_UART_app)。
+
+[IDE 設定與特殊檔案操作](https://released.github.io/slide_boot_loader_for_RA6/ide-settings.html#ide-ra6m3)

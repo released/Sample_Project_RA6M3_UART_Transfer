@@ -70,3 +70,5 @@ SCI7 Log uses a separate 3.3-V-compatible USB-UART adapter on J23; it is indepen
 - Transfer uses its own programmer image and requires no App BIN. Boot stays silent and has no terminal reset commands.
 - [Update timings, report summaries and result limits](https://released.github.io/slide_boot_loader_for_RA6/experiments.html#ra6m3-uart-update-measurements).
 - Source repositories: [Transfer](https://github.com/released/Sample_Project_RA6M3_UART_Transfer) / [Boot](https://github.com/released/Sample_Project_RA6M3_ISP_Boot_loader_UART) / [App](https://github.com/released/Sample_Project_RA6M3_ISP_Boot_loader_UART_app).
+
+[IDE settings and special-file operations](https://released.github.io/slide_boot_loader_for_RA6/ide-settings.html#ide-ra6m3)
